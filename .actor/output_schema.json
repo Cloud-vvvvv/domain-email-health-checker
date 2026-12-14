@@ -1,1 +1,1 @@
-{"actorSpecification":1,"title":"Output","properties":{"dataset":{"type":"string","title":"Results","description":"Dataset with one item per checked domain: domain, score, grade, MX, SPF, DMARC, DKIM, MTA-STS, TLS-RPT and issues.","template":"{{links.apiDefaultDatasetUrl}}/items"}}}
+{"actorOutputSchemaVersion":1,"title":"Output","properties":{"dataset":{"type":"string","title":"Results","description":"Dataset with one item per checked domain: domain, score, grade, MX, SPF, DMARC, DKIM, MTA-STS, TLS-RPT and issues.","template":"{{links.apiDefaultDatasetUrl}}/items"}}}
