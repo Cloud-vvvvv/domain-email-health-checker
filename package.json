@@ -1,0 +1,1 @@
+{"dependencies":{"apify":"^3.0.0"},"description":"Bulk-check MX, SPF, DMARC, DKIM, MTA-STS for any list of domains. Score + issues per domain.","engines":{"node":">=18"},"main":"src/main.js","name":"domain-email-health-checker","scripts":{"start":"node src/main.js","test":"node --test"},"type":"module","version":"0.1.0"}
